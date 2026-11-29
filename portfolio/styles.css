@@ -1,0 +1,39 @@
+header { 
+    background-color: #7ad2cc;
+    padding: 5px; 
+}
+
+footer {
+    background-color: #7ad2cc;
+    padding: 5px;
+}
+
+div {
+   background-color: #f2f2f2;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.columns div {
+    padding: 15px;
+}
+
+a:hover {
+  background-color: yellow;
+  font-size: 18px;
+}
+
+.padding {
+    text-align: center;
+    padding: 10px;
+    background-color: lightblue;
+    border: 5px solid blue;
+}
+
+body{
+    background-image: url('ippobg.jpg');
+}

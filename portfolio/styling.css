@@ -1,0 +1,15 @@
+header { 
+    background-color: #7ad2cc;
+    padding: 5px; 
+}
+
+footer {
+    background-color: #7ad2cc;
+    padding: 5px;
+}
+
+div {
+    background-color: #f2f2f2;
+    padding: 10px;
+    column-count: 3;
+}
