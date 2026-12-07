@@ -1,0 +1,249 @@
+p {
+    text-align: center;
+    color: red;
+    opacity: 0;
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+    
+}
+
+:root {
+    --pixle-size: 8;
+}
+
+.megaman_sheet {
+    animation: moveSpritesheet 1s steps(5) infinite;
+     width: calc(128px * var(--pixle-size));
+     image-rendering: pixelated;
+}
+
+.megaman {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: left 2s linear, top 2s linear;
+    width: calc(25px * var(--pixle-size));
+    height: calc(27px * var(--pixle-size));
+    overflow: hidden;
+}
+
+@keyframes moveSpritesheet {
+    from {
+        transform: translate3d(0px, 0, 0)
+    }
+    to {
+        transform: translate3d(-100%, 0, 0)
+    }
+}
+
+.reality {
+    color: red;
+    text-align: center;
+    white-space: nowrap;
+    width: fit-content;
+    margin: 0 auto;
+
+    clip-path: inset(0 100% 0 0);
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 23ch;
+    }
+}
+
+@keyframes blink {
+    from, to {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: red;
+    }
+    
+}
+
+.one.show {
+    animation: slideIn 2s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.two.show {
+    animation: zoomIn 2s ease-out forwards;
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.three.show {
+    animation: quickPop 0.45s ease-out forwards;
+}
+
+@keyframes quickPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.four.show {
+    animation: glitchIn 0.7s steps(2) forwards;
+}
+
+@keyframes glitchIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translateX(12px);
+    }
+
+    50% {
+        transform: translateX(-8px);
+    }
+
+    75% {
+        transform: translateX(5px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.five.show {
+    animation: floatIn 1.5s ease-out forwards;
+}
+
+@keyframes floatIn {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.six.show {
+    animation: focusIn 0.6s ease-out forwards;
+}
+
+@keyframes focusIn {
+    from {
+        opacity: 0;
+        filter: blur(12px);
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+    }
+}
+
+.seven.show {
+    animation: finalReveal 0.5s ease-out forwards;
+}
+
+@keyframes finalReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+.container {
+    border: solid red;
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(29, 30, 31);
+}
+
+.itachi {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 576px;
+    height: 384px;
+
+    overflow: hidden;
+}
+
+.itachi_sheet {
+    width: 1600%;
+    height: 100%;
+    image-rendering: pixelated;
+}
+
+.itachi.talking .itachi_sheet {
+    animation: talk 1s steps(15, end) infinite;
+}
+
+@keyframes talk {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-93.75%);
+    }
+}
