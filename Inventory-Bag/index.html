@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naruto's Inventory Bag</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- Top section: title and intro -->
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="hero-kicker">Hidden Leaf · A-Rank Mission</p>
+          <h1>
+            <svg class="hero-leaf" viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M6 26 C8 14 16 6 28 4 C24 16 18 24 8 28 C10 22 12 18 16 14"
+                fill="#3f6b4a"
+                stroke="#23432c"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Naruto's Inventory Bag
+            <svg class="hero-leaf hero-leaf-flip" viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M6 26 C8 14 16 6 28 4 C24 16 18 24 8 28 C10 22 12 18 16 14"
+                fill="#4f8258"
+                stroke="#23432c"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </h1>
+          <p class="hero-intro">
+            Naruto has an A-rank mission ahead. Choose each item carefully before
+            you leave the village.
+          </p>
+        </div>
+
+        <div class="hero-emblem">
+          <img src="uzumaki.png" alt="Uzumaki spiral symbol" />
+        </div>
+      </header>
+
+      <main class="layout">
+        <!-- Available items that can be collected -->
+        <section class="panel available-panel" aria-labelledby="available-heading">
+          <div class="panel-heading">
+            <h2 id="available-heading">Available Items</h2>
+            <p>Mission supplies laid out on the scroll table.</p>
+          </div>
+
+          <div class="item-grid" id="available-items">
+            <article
+              class="item-card kunai-card"
+              data-item-name="5 Kunai"
+              data-item-order="1"
+              role="button"
+              tabindex="0"
+              aria-label="Pack 5 Kunai into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <path
+                    d="M32 4 L38 22 L32 18 L26 22 Z"
+                    fill="#c9d4de"
+                    stroke="#2b2f36"
+                    stroke-width="2"
+                  />
+                  <rect
+                    x="28"
+                    y="20"
+                    width="8"
+                    height="22"
+                    rx="2"
+                    fill="#8a5a32"
+                    stroke="#2b2f36"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="32"
+                    cy="50"
+                    r="8"
+                    fill="none"
+                    stroke="#2b2f36"
+                    stroke-width="3"
+                  />
+                  <circle cx="32" cy="50" r="3" fill="#f4a024" />
+                </svg>
+              </div>
+              <h3>5 Kunai</h3>
+              <p class="item-note">Sharp throwing knives for close combat.</p>
+              <span class="item-tag">Weapon</span>
+            </article>
+
+            <article
+              class="item-card shuriken-card"
+              data-item-name="3 Shuriken"
+              data-item-order="2"
+              role="button"
+              tabindex="0"
+              aria-label="Pack 3 Shuriken into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <path
+                    d="M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z"
+                    fill="#b7c3ce"
+                    stroke="#2b2f36"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="32" cy="32" r="6" fill="#1d3557" />
+                  <circle cx="32" cy="32" r="2.5" fill="#f4a024" />
+                </svg>
+              </div>
+              <h3>3 Shuriken</h3>
+              <p class="item-note">Spinning stars for ranged ninja attacks.</p>
+              <span class="item-tag">Weapon</span>
+            </article>
+
+            <article
+              class="item-card wallet-card"
+              data-item-name="Frog Wallet"
+              data-item-order="3"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Frog Wallet into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <ellipse cx="32" cy="38" rx="18" ry="14" fill="#3f6b4a" stroke="#2b2f36" stroke-width="2" />
+                  <circle cx="24" cy="24" r="7" fill="#6f9a62" stroke="#2b2f36" stroke-width="2" />
+                  <circle cx="40" cy="24" r="7" fill="#6f9a62" stroke="#2b2f36" stroke-width="2" />
+                  <circle cx="24" cy="24" r="2.5" fill="#1b2a4a" />
+                  <circle cx="40" cy="24" r="2.5" fill="#1b2a4a" />
+                  <circle cx="32" cy="40" r="4" fill="#f4a024" />
+                </svg>
+              </div>
+              <h3>Frog Wallet</h3>
+              <p class="item-note">Can be used to store money.</p>
+              <span class="item-tag">Gear</span>
+            </article>
+
+            <article
+              class="item-card pills-card"
+              data-item-name="Food Pills"
+              data-item-order="4"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Food Pills into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <rect x="14" y="26" width="16" height="16" rx="8" fill="#f4a024" stroke="#2b2f36" stroke-width="2" />
+                  <rect x="34" y="22" width="16" height="16" rx="8" fill="#a33b32" stroke="#2b2f36" stroke-width="2" />
+                  <rect x="24" y="38" width="16" height="16" rx="8" fill="#3f6b4a" stroke="#2b2f36" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Food Pills</h3>
+              <p class="item-note">Quick energy for a long mission.</p>
+              <span class="item-tag">Supply</span>
+            </article>
+
+            <article
+              class="item-card scroll-card"
+              data-item-name="Storage Scroll"
+              data-item-order="5"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Storage Scroll into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <rect x="16" y="14" width="32" height="36" rx="3" fill="#fff8ea" stroke="#2b2f36" stroke-width="2" />
+                  <rect x="16" y="14" width="32" height="6" fill="#7a4b28" />
+                  <rect x="16" y="44" width="32" height="6" fill="#7a4b28" />
+                  <path d="M24 28 H40 M24 34 H36" stroke="#a33b32" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Storage Scroll</h3>
+              <p class="item-note">Can be used to store 2 items.</p>
+              <span class="item-tag">Tool</span>
+            </article>
+
+            <article
+              class="item-card medical-card"
+              data-item-name="Medical Kit"
+              data-item-order="6"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Medical Kit into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <rect x="12" y="20" width="40" height="28" rx="4" fill="#fff8ea" stroke="#2b2f36" stroke-width="2" />
+                  <rect x="28" y="14" width="8" height="8" rx="1" fill="#a33b32" stroke="#2b2f36" stroke-width="2" />
+                  <path d="M32 26 V42 M24 34 H40" stroke="#a33b32" stroke-width="4" />
+                </svg>
+              </div>
+              <h3>Medical Kit</h3>
+              <p class="item-note">Bandages and care for field injuries.</p>
+              <span class="item-tag">Medical</span>
+            </article>
+
+            <article
+              class="item-card comic-card"
+              data-item-name="Comic Book"
+              data-item-order="7"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Comic Book into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <path d="M16 14 H34 V50 H16 Z" fill="#f4a024" stroke="#2b2f36" stroke-width="2" />
+                  <path d="M34 14 H48 V50 H34 Z" fill="#1b2a4a" stroke="#2b2f36" stroke-width="2" />
+                  <path d="M20 22 H30 M20 28 H28" stroke="#fff8ea" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Comic Book</h3>
+              <p class="item-note">A favorite read for quiet moments.</p>
+              <span class="item-tag">Personal</span>
+            </article>
+
+            <article
+              class="item-card ramen-card"
+              data-item-name="Instant Ramen"
+              data-item-order="8"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Instant Ramen into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <path d="M14 30 H50 L46 50 H18 Z" fill="#f4a024" stroke="#2b2f36" stroke-width="2" />
+                  <ellipse cx="32" cy="30" rx="18" ry="6" fill="#fff8ea" stroke="#2b2f36" stroke-width="2" />
+                  <path d="M24 18 C24 24 28 24 28 18 M32 16 C32 22 36 22 36 16 M40 18 C40 24 44 24 44 18" fill="none" stroke="#7a4b28" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Instant Ramen</h3>
+              <p class="item-note">A warm meal for the road.</p>
+              <span class="item-tag">Food</span>
+            </article>
+
+            <article
+              class="item-card bombs-card"
+              data-item-name="Paper Bombs"
+              data-item-order="9"
+              role="button"
+              tabindex="0"
+              aria-label="Pack Paper Bombs into the bag"
+            >
+              <div class="item-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <rect x="18" y="12" width="28" height="40" rx="2" fill="#fff8ea" stroke="#2b2f36" stroke-width="2" />
+                  <path d="M32 20 V44 M24 28 H40 M26 36 H38" stroke="#a33b32" stroke-width="2" />
+                  <circle cx="32" cy="32" r="5" fill="#f4a024" stroke="#2b2f36" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Paper Bombs</h3>
+              <p class="item-note">Explosive tags for traps and attacks.</p>
+              <span class="item-tag">Weapon</span>
+            </article>
+          </div>
+          <p class="available-empty" id="available-empty" hidden>
+            All supplies are packed.
+          </p>
+        </section>
+
+        <!-- Bag area showing collected items -->
+        <section class="panel bag-panel" id="bag-panel" aria-labelledby="bag-heading">
+          <div class="panel-heading">
+            <h2 id="bag-heading">Inventory Bag</h2>
+            <p id="bag-capacity-note">The bag holds 5 items. A Storage Scroll raises that to 7.</p>
+          </div>
+
+          <p class="bag-full-banner" id="bag-full-banner" hidden>Bag full</p>
+
+          <div class="bag-scroll">
+            <div class="scroll-rod" aria-hidden="true"></div>
+            <div class="bag-body" id="bag-body">
+              <div class="bag-empty" id="bag-empty">
+                <p class="bag-empty-title">The bag is empty</p>
+                <p>Collected items will rest on this scroll.</p>
+              </div>
+              <div class="item-grid bag-grid" id="bag-items" hidden></div>
+            </div>
+            <div class="scroll-rod" aria-hidden="true"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Feedback / status bar -->
+      <footer class="status-bar" aria-live="polite">
+        <p class="status-count">
+          <span class="status-label">Items in bag</span>
+          <strong id="item-count">0</strong>
+          <span class="status-capacity" id="item-capacity">/ 5</span>
+        </p>
+        <p class="status-message" id="status-message">
+          Pack your supplies, then start the mission.
+        </p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
